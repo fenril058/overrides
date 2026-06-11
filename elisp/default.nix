@@ -1,5 +1,5 @@
 /*
-Function that should be passed to overrideScope' under an emacsTwist scope.
+Function that should be passed to overrideScope under an emacsTwist scope.
 */
 # Both self and super are instances of emacsTwist scope.
 self: super: {
@@ -22,7 +22,7 @@ self: super: {
       (lib.intersectLists
         (builtins.attrNames esuper)
         (lib.pipe (builtins.readDir ./.) [
-          (lib.filterAttrs (name: type: type == "regular" && name != "default.nix"))
+          (lib.filterAttrs (name: type: type == "regular" && lib.hasSuffix ".nix" name && name != "default.nix"))
           builtins.attrNames
           (builtins.map (lib.removeSuffix ".nix"))
         ]))
