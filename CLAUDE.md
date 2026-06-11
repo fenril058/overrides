@@ -21,10 +21,10 @@ This is a fork of `emacs-twist/overrides`.
 
 - **`master`** — a pure mirror of `upstream/master`. Do **not** commit here;
   only fast-forward it from upstream.
-- **`develop`** — personal integration branch carrying all local changes
+- **`local`** — personal integration branch carrying all local changes
   (private overrides, experiments). Rebase onto `master` when upstream moves.
 - **topic branches** (`fix/...`, `feat/...`) — branched off `master`, one
-  package/change each, kept PR-ready for upstream. Merged into `develop`.
+  package/change each, kept PR-ready for upstream. Merged into `local`.
 
 `upstream` remote: `https://github.com/emacs-twist/overrides`.
 
