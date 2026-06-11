@@ -1,7 +1,7 @@
 # Based on https://github.com/akirak/nixpkgs/blob/tree-sitter-mermaid/pkgs/applications/editors/emacs/elisp-packages/elpa-packages.nix#L120
 # originally written by Damien Cassou.
 {pkgs, ...}: old: let
-  moduleSuffix = pkgs.stdenv.targetPlatform.extensions.sharedLibrary;
+  moduleSuffix = pkgs.stdenv.hostPlatform.extensions.sharedLibrary;
 in {
   nativeBuildInputs = [
     pkgs.gcc
