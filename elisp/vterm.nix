@@ -15,7 +15,7 @@
   preBuild = ''
     mkdir -p build
     cd build
-    cmake ..
+    cmake .. $cmakeFlags
     make
     install -m444 -t . ../*.so
     install -m600 -t . ../*.el
